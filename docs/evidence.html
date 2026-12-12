@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Study comparisons</title><style>body{max-width:1100px;margin:40px auto;padding:0 24px;font:16px/1.8 system-ui,sans-serif;color:#1f2328}a{color:#0969da}h1,h2{border-bottom:1px solid #d0d7de}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #d0d7de;padding:8px 12px;text-align:left}nav{margin-bottom:28px}</style></head><body><nav><a href="../index.html">Home</a> · <a href="../docs/papers.html">Papers</a> · <a href="../docs/insights.html">Insights</a> · <a href="../docs/benchmarks.html">Data and metrics</a></nav><main><h1 id="study-comparisons">Study comparisons</h1>
+<p>Reported methods and settings are paired with concrete follow-up comparisons. The comparison column describes experimental designs for further study.</p>
+<h2 id="outdoor-thermal-comfort-guided-automatic-generation-of-3d-urban-building-layouts-a-classifier-free-conditional-diffusion-model">Outdoor thermal comfort-guided automatic generation of 3D urban building layouts: A Classifier-free conditional diffusion model</h2>
+<p><a href="https://doi.org/10.1016/j.buildenv.2026.115368">Paper</a> · Publication / issue: 2026-12-01</p>
+<p>Conditional diffusion uses wind/UTCI simulation to select layouts, feeds selected examples back into training, and applies classifier-free guidance.</p>
+<p><strong>Study setting:</strong> Simulation-selected samples, data feedback, and classifier-free guidance each change the generation process.</p>
+<p><strong>Comparison:</strong> Fix candidate count and solver calls; vary sample selection, data updates, and guidance strength independently.</p>
+<h2 id="automated-bim-to-bem-reconstruction-for-energyplus-thermal-load-simulation-using-bim-derived-room-boundary-data">Automated BIM-to-BEM reconstruction for EnergyPlus thermal load simulation using BIM-derived room boundary data</h2>
+<p><a href="https://doi.org/10.1016/j.enbuild.2026.118264">Paper</a> · Publication / issue: 2026-12-01</p>
+<p>Room floor boundaries and ownership feed 2D topology parsing and rule-based semantic completion for EnergyPlus zones.</p>
+<p><strong>Study setting:</strong> Office and metro cases; IdealLoads settings belong to the load-model definition.</p>
+<p><strong>Comparison:</strong> Substitute reference and predicted room boundaries while holding envelope, schedules, and load assumptions fixed.</p>
+<h2 id="surrogate-conditioned-optimizer-ranking-in-block-scale-urban-energy-design-a-comparison-of-policy-learning-and-pareto-search">Surrogate-conditioned optimizer ranking in block-scale urban energy design: A comparison of policy learning and Pareto search</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2026.128733">Paper</a> · Publication / issue: 2026-12</p>
+<p>DDPG and NSGA-II share a DNN surrogate and query budget; twelve-descriptor candidates are projected into feasible blocks and compared across models and climates.</p>
+<p><strong>Study setting:</strong> DDPG and NSGA-II use a shared DNN response surface; realization maps descriptor candidates to geometry.</p>
+<p><strong>Comparison:</strong> Match surrogate calls, then score unique feasible blocks with an independent physical evaluator.</p>
+<h2 id="rethinking-level-of-detail-lod-for-bim-bem-workflows-geometry-envelope-and-hvac-effects-on-interoperability-and-energy-simulation">Rethinking level of detail (LoD) for BIM-BEM workflows: Geometry, envelope and HVAC effects on interoperability and energy simulation</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.117719">Paper</a> · Publication / issue: 2026-12</p>
+<p>Revit-gbXML-DesignBuilder export scenarios separately examine geometry, envelope properties, and HVAC information.</p>
+<p><strong>Study setting:</strong> University Revit/gbXML/DesignBuilder workflow; geometry, envelope, and HVAC detail are distinct factors. The source reports 36–59% overestimation under simplified HVAC information in this case.</p>
+<p><strong>Comparison:</strong> Vary geometry, envelope, and HVAC information independently and retain measured-reference conditions.</p>
+<h2 id="coupling-urban-morphology-with-non-geometric-building-stock-attributes-for-joint-optimization-of-building-energy-and-rooftopfacade-photovoltaic-potential-a-helsinki-urban-block-case-study">Coupling urban morphology with non-geometric building-stock attributes for joint optimization of building energy and rooftop–facade photovoltaic potential: A Helsinki urban-block case study</h2>
+<p><a href="https://doi.org/10.1016/j.scs.2026.108037">Paper</a> · Publication / issue: 2026-11-01</p>
+<p>XGBoost learns morphology and stock attributes from 1,373 blocks; 3-by-3 parametric scenarios and NSGA-II explore EUI and PV objectives.</p>
+<p><strong>Study setting:</strong> Helsinki block morphology with a three-by-three scenario design and NSGA-II.</p>
+<p><strong>Comparison:</strong> Report feasible forms and roof/facade contributions by scenario under a fixed parameter domain.</p>
+<h2 id="a-surrogate-assisted-framework-for-district-scale-urban-morphology-optimization-toward-reduced-building-energy-demand">A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2026.128294">Paper</a> · First online: 2026-06-27 · Publication / issue: 2026-11-01</p>
+<p>Planning genes decode morphology indicators for an EnergyPlus-trained surrogate and development-intensity search.</p>
+<p><strong>Study setting:</strong> Gene-based district configurations evaluated through an EnergyPlus-linked surrogate.</p>
+<p><strong>Comparison:</strong> Hold out complete districts and compare cell-level prediction with district-level aggregation.</p>
+<h2 id="automated-dimension-aware-bim-reconstruction-from-annotated-floorplans-through-optimization-based-textgeometry-matching">Automated dimension-aware BIM reconstruction from annotated floorplans through optimization-based text–geometry matching</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.107204">Paper</a> · Publication / issue: 2026-11</p>
+<p>Optimization matches dimension text with geometry to reconstruct metrically informed BIM.</p>
+<p><strong>Study setting:</strong> Partial dimension text supplies scale and geometry constraints in plan-to-BIM reconstruction.</p>
+<p><strong>Comparison:</strong> Pair complete, partial, noisy, and absent dimension inputs with the same drawing set.</p>
+<h2 id="a-fully-automated-dm-bim-bem-pipeline-enabling-graph-based-intelligence-interoperability-and-performance-driven-early-design">A fully automated DM-BIM-BEM pipeline enabling graph-based intelligence, interoperability, and performance-driven early design</h2>
+<p><a href="https://doi.org/10.1016/j.aei.2026.104824">Paper</a> · First arXiv: 2026-01-23 · Publication / issue: 2026-10</p>
+<p>Geometry cleaning, space generation, and topology graphs produce ontology-aligned BIM with reversible EnergyPlus conversion.</p>
+<p><strong>Study setting:</strong> Brep cleaning, spatial reconstruction, ontology-linked BIM, and reversible EnergyPlus conversion.</p>
+<p><strong>Comparison:</strong> Retain objects and boundary graphs before and after each conversion to measure information transfer.</p>
+<h2 id="automated-generation-and-surrogate-modeling-of-3d-urban-wind-simulation-based-on-physics-informed-graph-neural-networks-a-two-stage-framework">Automated generation and surrogate modeling of 3D urban wind simulation based on physics-informed graph neural networks: a two-stage framework</h2>
+<p><a href="https://doi.org/10.1016/j.aei.2026.104835">Paper</a> · Publication / issue: 2026-09</p>
+<p>Enhanced DDPM layouts feed automated CFD labels and T-shaped sampling for a priority-based physical graph network predicting wind and pressure.</p>
+<p><strong>Study setting:</strong> DDPM layouts and temperature-based spatial sampling feed a physics-informed graph model.</p>
+<p><strong>Comparison:</strong> Fix CFD calls and compare spatial sampling, field accuracy, and selected-design performance separately.</p>
+<h2 id="adapting-occlusion-completion-methods-for-scan-to-bim-automation">Adapting occlusion completion methods for scan-to-BIM automation</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.107052">Paper</a> · Publication / issue: 2026-09</p>
+<p>Unbounded completion replaces complete-object normalization with partial-input processing and learns object extent and point confidence.</p>
+<p><strong>Study setting:</strong> Bounding-box normalization changes the extent information available to the completion model.</p>
+<p><strong>Comparison:</strong> Compare partial-input, perturbed estimated, and full-reference boxes under identical observed points.</p>
+<h2 id="ready-to-sim-inverse-parametric-building-modeling-via-universal-anchor-representation-for-urban-simulation">Ready to Sim? Inverse Parametric Building Modeling via Universal Anchor Representation for Urban Simulation</h2>
+<p><a href="https://doi.org/10.1145/3770855.3819045">Paper</a> · First online: 2026-08-08 · Publication / issue: 2026-08-08</p>
+<p>Normalized hierarchical anchors constrain parameters; a DSL/compiler creates an editable program graph, with VLM overlay feedback.</p>
+<p><strong>Study setting:</strong> Hierarchical anchors, an urban representation, a DSL/compiler, and top-view visual feedback.</p>
+<p><strong>Comparison:</strong> Match feedback iterations and manual inputs; inspect compiled geometry and transferred parameters.</p>
+<h2 id="video-driven-gaussian-splatting-for-as-built-building-geometry-with-energy-simulation">Video-driven Gaussian splatting for as-built building geometry with energy simulation</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106981">Paper</a> · First online: 2026-05-09 · Publication / issue: 2026-08</p>
+<p>Drone video, SfM, and 2DGS produce exterior geometry, followed by planarization and closed-envelope preparation for energy simulation.</p>
+<p><strong>Study setting:</strong> GEMA uses reconstructed envelopes and manual window repair. Building 1: PSSIM 0.84 with simulation N/A versus 0.68 and 20,268 kWh with densification; model-based reference.</p>
+<p><strong>Comparison:</strong> Pair image settings with envelope closure, repair time, solver success, and reference-model energy deviation.</p>
+<h2 id="automated-bim-generation-from-inconsistent-multi-view-raster-architectural-drawings-with-missing-dimensions">Automated BIM generation from inconsistent multi-view raster architectural drawings with missing dimensions</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106971">Paper</a> · Publication / issue: 2026-07</p>
+<p>Cost matrices and Hungarian assignment connect objects across orientation, scale, and projection discrepancies before BIM generation.</p>
+<p><strong>Study setting:</strong> Cost-matrix assignment and Hungarian matching; reported matching F1 is around 0.93 in its source task.</p>
+<p><strong>Comparison:</strong> Track matching, scale anchors, component geometry, and complete-model conversion as separate stages.</p>
+<h2 id="mansion-multi-floor-language-to-3d-scene-generation-for-long-horizon-tasks">MANSION: Multi-floor lANguage-to-3D Scene generatIOn for loNg-horizon tasks</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Che_MANSION_Multi-floor_lANguage-to-3D_Scene_generatIOn_for_loNg-horizon_tasks_CVPR_2026_paper.html">Paper</a> · First arXiv: 2026-03-12 · Publication / issue: 2026-06</p>
+<p>Whole-building and floor-level planning combine vertically aligned cores, constrained growth, and interactive scene/task instantiation.</p>
+<p><strong>Study setting:</strong> MansionWorld card describes 1,000 buildings, two to ten floors, and over 10,000 rooms; runtime floor switching has its own interface.</p>
+<p><strong>Comparison:</strong> Group templates before splitting; evaluate vertical geometry, navmesh paths, and executed transitions.</p>
+<h2 id="edges-compete-for-trust-group-relative-edge-optimization-for-building-reconstruction-from-point-clouds">Edges Compete for Trust: Group Relative Edge Optimization for Building Reconstruction from Point Clouds</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Edges_Compete_for_Trust_Group_Relative_Edge_Optimization_for_Building_CVPR_2026_paper.html">Paper</a> · Publication / issue: 2026-06</p>
+<p>Geometric alignment rewards become group-relative confidence targets with cross-entropy and entropy regularization.</p>
+<p><strong>Study setting:</strong> GREO uses edge alignment rewards, group-relative confidence learning, cross-entropy, and entropy terms.</p>
+<p><strong>Comparison:</strong> Fix candidate edges, annotations, and compute before comparing reward granularity.</p>
+<h2 id="buildinggpt-auto-regressive-building-wireframe-reconstruction-model-with-reinforcement-learning">BuildingGPT: Auto-Regressive Building Wireframe Reconstruction Model with Reinforcement Learning</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BuildingGPT_Auto-Regressive_Building_Wireframe_Reconstruction_Model_with_Reinforcement_Learning_CVPR_2026_paper.html">Paper</a> · Publication / issue: 2026-06</p>
+<p>Footprint-to-roof sequencing is pretrained and then refined with PSF preference pairs, DPO, and positive-sample likelihood.</p>
+<p><strong>Study setting:</strong> Hierarchical autoregressive pretraining followed by preference optimization with positive-sample likelihood.</p>
+<p><strong>Comparison:</strong> Inspect sequence quality and final geometry under the same observation and preference-pair budget.</p>
+<h2 id="building-diffusion-graph-discrete-diffusion-model-for-architectural-volumetric-design-generation">Building-Diffusion: Graph Discrete Diffusion Model For Architectural Volumetric Design Generation</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026W/CV4AEC/html/Sehaba_Building-Diffusion_Graph_Discrete_Diffusion_Model_For_Architectural_Volumetric_Design_Generation_CVPRW_2026_paper.html">Paper</a> · Publication / issue: 2026-06</p>
+<p>A self-supervised functional graph conditions discrete denoising of voxel-node classes on a fixed computational graph.</p>
+<p><strong>Study setting:</strong> CVPR 2026 CV4AEC workshop study; fixed message-passing carrier and generated occupancy have separate connectivity definitions.</p>
+<p><strong>Comparison:</strong> Hold the requested functional graph fixed and inspect voxel, opening, and path-level connectivity.</p>
+<h2 id="buildanypoint-3d-building-structured-abstraction-from-diverse-point-clouds">BuildAnyPoint: 3D Building Structured Abstraction from Diverse Point Clouds</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Hua_BuildAnyPoint_3D_Building_Structured_Abstraction_from_Diverse_Point_Clouds_CVPR_2026_paper.html">Paper</a> · First arXiv: 2026-02-27 · Publication / issue: 2026-06</p>
+<p>Loca-DiT restores sparse or uneven point distributions before autoregressive structured building-mesh generation.</p>
+<p><strong>Study setting:</strong> AHN and LoD2BuildingPCC observations; simulated SfM/Sparse and real ALS conditions remain separate.</p>
+<p><strong>Comparison:</strong> Keep building-level splits and paired point budgets through completion and mesh generation.</p>
+<h2 id="semi-automated-reconstruction-and-editing-of-building-energy-models-from-vector-floor-plans">Semi-automated reconstruction and editing of building energy models from vector floor plans</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106882">Paper</a> · Publication / issue: 2026-05</p>
+<p>Rule-based wall extension and closure form a topology representation, supplemented with vertical dimensions before gbXML generation and language editing.</p>
+<p><strong>Study setting:</strong> Vector drawings provide planar information; vertical dimensions and model edits are explicit additional inputs.</p>
+<p><strong>Comparison:</strong> Record dimension input and repair time alongside space closure and downstream model error.</p>
+<h2 id="automated-generation-of-building-energy-model-geometry-from-bim-derived-space-and-opening-volumes">Automated generation of building energy model geometry from BIM-derived space and opening volumes</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106840">Paper</a> · Publication / issue: 2026-05</p>
+<p>Space and opening solids produce second-level space boundaries for heat-exchange geometry.</p>
+<p><strong>Study setting:</strong> Space and opening volumes assume consistent coordinates, wall thickness, and intersection treatment.</p>
+<p><strong>Comparison:</strong> Perturb coordinates, thickness, and intersections one factor at a time and inspect boundary graphs.</p>
+<h2 id="bwfnet-3d-building-reconstruction-via-building-wireframe-from-single-off-nadir-image-with-semi-weak-supervision">BWFNet: 3D building reconstruction via building wireframe from single off-nadir image with semi-weak supervision</h2>
+<p><a href="https://doi.org/10.1016/j.eswa.2025.131047">Paper</a> · Publication / issue: 2026-04-25</p>
+<p>Three footprint and four roof points support structure/corner decoders and consistency learning with weak and complete labels.</p>
+<p><strong>Study setting:</strong> BWFNet combines a small fully labeled subset with weak labels and geometric keypoint priors.</p>
+<p><strong>Comparison:</strong> Match full and weak annotation effort and measure candidate recall before final wireframe quality.</p>
+<h2 id="street-view-imagery-based-method-for-reconstructing-3d-building-façade-openings">Street view imagery-based method for reconstructing 3D building façade openings</h2>
+<p><a href="https://doi.org/10.1016/j.autcon.2026.106842">Paper</a> · Publication / issue: 2026-04</p>
+<p>Panorama-derived intrinsics map opening pixels into 3D and refine low-LoD buildings.</p>
+<p><strong>Study setting:</strong> Street-view panoramas, camera geometry, and facade/opening correspondence in Amsterdam.</p>
+<p><strong>Comparison:</strong> Pair masks, camera estimates, and oriented opening areas to attribute window-ratio errors.</p>
+<h2 id="bim-geometric-error-detection-for-building-energy-model-generation">BIM geometric error detection for building energy model generation</h2>
+<p><a href="https://doi.org/10.1016/j.jobe.2026.115667">Paper</a> · Publication / issue: 2026-03</p>
+<p>Computational-solid-geometry algorithms locate three classes of errors affecting BIM-to-BEM conversion.</p>
+<p><strong>Study setting:</strong> Constructive-solid geometry supports explicit identification of simulation-relevant BIM errors.</p>
+<p><strong>Comparison:</strong> Inject one geometric error class at a time while holding physical assumptions fixed.</p>
+<h2 id="accurate-urban-solar-potential-estimation-empowered-by-multimodal-3-d-building-reconstruction-a-case-study-in-landshut-germany">Accurate urban solar potential estimation empowered by multimodal 3-D building reconstruction: a case study in Landshut, Germany</h2>
+<p><a href="https://doi.org/10.1016/j.apenergy.2025.127231">Paper</a> · Publication / issue: 2026-02</p>
+<p>RGB, DSM, and points support reconstruction, solar calculations, PV placement, and uncertainty analysis.</p>
+<p><strong>Study setting:</strong> Landshut multimodal images, DSM, and point observations with a manually prepared geometry reference.</p>
+<p><strong>Comparison:</strong> Match weather and solar settings and inspect roof/facade contributions after geometry substitution.</p>
+<h2 id="an-automated-framework-for-converting-point-cloud-data-to-building-information-modeling-with-segmentation-and-refinement">An automated framework for converting point cloud data to building information modeling with segmentation and refinement</h2>
+<p><a href="https://doi.org/10.1016/j.engappai.2025.112915">Paper</a> · Publication / issue: 2026-01</p>
+<p>Semantic segmentation, instance clustering, parameters, and corner refinement produce IFC objects.</p>
+<p><strong>Study setting:</strong> High-density residential interior scans define the acquisition setting.</p>
+<p><strong>Comparison:</strong> Split by source interior and pair density degradation with component refinement quality.</p>
+<h2 id="visual-to-executable-procedural-reconstruction-of-buildings">Visual-to-Executable Procedural Reconstruction of Buildings</h2>
+<p><a href="https://arxiv.org/abs/2611.03143">Paper</a> · First arXiv: 2026-11-02 · Publication / issue: 2026</p>
+<p>A global layout tree and local component parameters are corrected through rendering feedback and deterministically compiled.</p>
+<p><strong>Study setting:</strong> Layout trees, local parameters, and visual feedback compile to executable CGA buildings.</p>
+<p><strong>Comparison:</strong> Fix the grammar inventory and compare manual, retrieval, and learned programs under identical edits.</p>
+<h2 id="sat3dgen-comprehensive-street-level-3d-scene-generation-from-single-satellite-image">Sat3DGen: Comprehensive Street-Level 3D Scene Generation from Single Satellite Image</h2>
+<p><a href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/7edc4f114647cea088db4e27ff330d03-Abstract-Conference.html">Paper</a> · First arXiv: 2026-05-14 · Publication / issue: 2026</p>
+<p>Gravity-density loss, boundary tokens, relative depth, and perspective training improve generated scene geometry.</p>
+<p><strong>Study setting:</strong> Sat3DGen VIGOR out-of-domain comparison reports height RMSE 6.76 m versus 5.20 m; orthographic input, level panorama, and terrain assumptions retained.</p>
+<p><strong>Comparison:</strong> Stratify by terrain, camera tilt, and held-out region under the same reference height source.</p>
+<h2 id="archsym-detecting-3d-grounded-architectural-symmetries-in-the-wild">ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.html">Paper</a> · First arXiv: 2026-04-24 · Publication / issue: 2026</p>
+<p>SfM and cross-view matching support symmetry labels, with signed distances relative to predicted geometry for single-image inference.</p>
+<p><strong>Study setting:</strong> ArchSym grounds architectural symmetry in reconstructed geometry.</p>
+<p><strong>Comparison:</strong> Cross region, view count, occlusion, and background difficulty in the test matrix.</p>
+<h2 id="proxybuild-text-guided-structured-3d-building-generation-with-mesh-anchored-procedural-proxies">ProxyBuild: Text-Guided Structured 3D Building Generation with Mesh-Anchored Procedural Proxies</h2>
+<p><a href="https://arxiv.org/abs/2609.23386">Paper</a> · First arXiv: 2026-09-20</p>
+<p>A face-edge graph predicts proxy roles before language attributes, retrieval, and hard-constrained assembly create editable components.</p>
+<p><strong>Study setting:</strong> ProxyBuild: full ACC 91.5%, NCR 95.7%; removing hard constraints keeps ACC 91.5% and changes NCR to 73.6%.</p>
+<p><strong>Comparison:</strong> Fix semantic labels and vary subdivision, retrieval, and solver constraints independently.</p>
+<h2 id="citylift-compositional-3d-urban-generation-from-a-single-image">CityLift: Compositional 3D Urban Generation from a Single Image</h2>
+<p><a href="https://arxiv.org/abs/2610.32728">Paper</a> · First arXiv: 2026-10-23</p>
+<p>Joint scene skeletons and building instances share coordinates with local flow models, producing separate textured meshes.</p>
+<p><strong>Study setting:</strong> CityLift uses scene and instance scales; F-score thresholds use grid units.</p>
+<p><strong>Comparison:</strong> Compare reference and estimated cameras/masks while preserving asset and scene holdouts.</p>
+<h2 id="any2building-unifying-point-clouds-and-images-for-building-reconstruction-via-shared-spatial-queries">Any2Building: Unifying Point Clouds and Images for Building Reconstruction via Shared Spatial Queries</h2>
+<p><a href="https://arxiv.org/abs/2611.23187">Paper</a> · First arXiv: 2026-11-17</p>
+<p>Occupancy-supervised spatial queries align observation modalities before surface flow and low-polygon reconstruction produce LoD2.</p>
+<p><strong>Study setting:</strong> Any2Building uses four observation modalities and separates occupancy, surface, and simplified geometry.</p>
+<p><strong>Comparison:</strong> Pair observation budgets within each modality and report city groups and output stages separately.</p>
+<h2 id="proc-gs-procedural-building-generation-for-city-assembly-with-3d-gaussians">Proc-GS: Procedural Building Generation for City Assembly with 3D Gaussians</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2025W/USM3D/html/Li_Proc-GS_Procedural_Building_Generation_for_City_Assembly_with_3D_Gaussians_CVPRW_2025_paper.html">Paper</a> · First arXiv: 2024-12-10 · Publication / issue: 2025-06</p>
+<p>Procedural constraints guide 3DGS asset extraction and variation, then repeat/scale/assembly operations generate buildings.</p>
+<p><strong>Study setting:</strong> ProcGS CVPR 2025 USM3D workshop study; multi-view observations and manually specified facade rules.</p>
+<p><strong>Comparison:</strong> Count rule authoring and editing time alongside render quality under a fixed rule inventory.</p>
+<h2 id="generative-gaussian-splatting-for-unbounded-3d-city-generation">Generative Gaussian Splatting for Unbounded 3D City Generation</h2>
+<p><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Xie_Generative_Gaussian_Splatting_for_Unbounded_3D_City_Generation_CVPR_2025_paper.html">Paper</a> · First arXiv: 2024-06-10 · Publication / issue: 2025-06</p>
+<p>A spatial decoder generates Gaussian attributes for visible BEV points, controlling the generated point budget.</p>
+<p><strong>Study setting:</strong> GaussianCity uses BEV points and visible views; CPU/GPU and rendering configurations affect timing.</p>
+<p><strong>Comparison:</strong> Use matched view, hardware, and density settings for timing and image/geometry comparisons.</p>
+<h2 id="point2building-reconstructing-buildings-from-airborne-lidar-point-clouds">Point2Building: Reconstructing buildings from airborne LiDAR point clouds</h2>
+<p><a href="https://doi.org/10.1016/j.isprsjprs.2024.07.012">Paper</a> · First arXiv: 2024-03-04 · First online: 2024-07-26 · Publication / issue: 2024-09</p>
+<p>An autoregressive sequence predicts vertices and faces with token rules, whole-mesh checks, and rejection sampling.</p>
+<p><strong>Study setting:</strong> Point2Building uses Berlin/Tallinn building observations, retraining, rejection, and mesh validity checks.</p>
+<p><strong>Comparison:</strong> Include rejected candidates and validation cost in the same generation budget.</p>
+<h2 id="building-gan-graph-conditioned-architectural-volumetric-design-generation">Building-GAN: Graph-Conditioned Architectural Volumetric Design Generation</h2>
+<p><a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Chang_Building-GAN_Graph-Conditioned_Architectural_Volumetric_Design_Generation_ICCV_2021_paper.pdf">Paper</a> · First arXiv: 2021-04-27 · Publication / issue: 2021-10</p>
+<p>Hierarchical functional and nonuniform voxel graphs connect through cross-graph pointers to assign spatial functions.</p>
+<p><strong>Study setting:</strong> Building-GAN links functional and voxel graphs through cross-graph pointers.</p>
+<p><strong>Comparison:</strong> Fix the functional graph and evaluate shared boundaries, openings, and navigable paths after conversion.</p>
+<h2 id="components-editing-and-verification">Components, editing and verification</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Representation and mechanism</th>
+<th>Controlled comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1145/3829340.3842245">CRAB: Cuboid-based Representation for As-built BIM from Point Clouds</a></td>
+<td>ProposalNet predicts semantic cuboids; relation-aware Flow Matching in AssemblyNet refines geometry and connections. Fixed flags support local edits, and opening–host relations guide IFC instantiation.</td>
+<td>Fix component matching; compare Structured3D-only versus full-CrabSet training and automatic assembly versus coarse human initialization. After successive opening edits, measure host retention, thickness and adjacency.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.36220">ARCH3D: Agentic Reconstruction of hierarCHical 3D building models</a></td>
+<td>An agent combines image semantics, segmentation masks and dense COLMAP measurements to construct and iteratively refine a hierarchy. Object identity makes attachments and components explicit editing targets.</td>
+<td>Apply successive edits to temporary fixtures, openings and façades. Retain object identity and intermediate renders; use shared cameras and scale to score target changes, neighboring-component preservation and time.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.28197">From Point Clouds to Engineering Models: Benchmarking Agentic 3D Reconstruction in the Built Environment</a></td>
+<td>S2Bench lets coding agents measure scans and build class-labeled components in a CAD/BIM kernel. Teams exchange revision-bound tasks and proposals. Evaluation covers surface fit, semantics and engineering relations.</td>
+<td>Report interior and façade subsets separately, stratified by extent and component count. Compare residual feedback, independent relation checks and collaboration under matched budgets, recording revision conflicts.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2609.28061">AstraLOD3: Zero-shot multimodal agentic reconstruction of LOD3 building models</a></td>
+<td>Images, calibrated cameras, filtered sparse SfM points and a language specification guide Python/Blender operations. Ablations vary guidance, modalities, configuration and repeated runs.</td>
+<td>Align scale and cameras within each building, then repeat modality ablations. Report projection agreement, openings, metric-scale error and time separately, including between-building variation.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-331-2026">Point2WSS: Reconstructing LoD2 Buildings from Aerial LiDAR Data using Multimodal Learning and Weighted Straight Skeleton</a></td>
+<td>Predicts a variable number of continuous parameters from point clouds. Footprints, heights and slopes drive Weighted Straight Skeleton roof construction and extrusion, connecting learned estimates with regularized geometry.</td>
+<td>Hold out survey areas and roof complexities. Measure footprint, slope, height and solid validity; vary sparsity and occlusion at fixed point counts to trace error propagation into meshes and simulation inputs.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jag.2026.105583">Automated conversion of unstructured mesh models to structured parametric CAD models for architectural applications</a></td>
+<td>GCNMOPNet predicts plausible CAD operation sequences. Implicit profiles become explicit lines, arcs and circles before solid operations, producing editable parameters and construction history.</td>
+<td>Match candidate budgets and compare overlap, operation validity and edit success. Apply matched changes to openings, roof slopes and component heights, recording rebuild success and local preservation.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026">Closing the Loop: Perceptually-Guided Iterative Generation of LoD2.0 3D Building Meshes for Building Digital Cousin development</a></td>
+<td>Extends an autoregressive BDC generator with a larger vertex vocabulary, latent image conditioning and a Building Mesh Quality Index for iterative feedback.</td>
+<td>Match candidate counts and rounds across one-shot generation, BMQI selection and feedback. Retain similarity, unique geometry counts and independent solid checks by building type.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-archives-L-4-W2-2026-87-2026">Towards AI-Generated 3D City Models: Bridging Research and Practice</a></td>
+<td>Compares BWFormer wireframes and Point2Building meshes on their original tests and an independent Vaihingen site. Hard planarity converts wireframes to solids; val3dity evaluates polygons and solids under ISO 19107, including the references.</td>
+<td>Evaluate native and commonly repaired outputs with fixed tolerances and explicit denominators. Report reference validity, repair time, volume change and simulation import success together.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1061/JCCEE5.CPENG-6386">Text2BIM: Generating Building Models Using a Large Language Model-Based Multiagent Framework</a></td>
+<td>Multiple agents translate design intentions into programs calling modeling APIs. Domain-rule checks feed revisions, and a Vectorworks prototype supports conversational authoring with internal layouts.</td>
+<td>Fix tasks and rules across a single agent, multiple roles and checking feedback. Score storeys, dimensions, materials and openings, then measure human interventions and preservation through successive edits.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.enbuild.2026.117387">Sketch-to-Energy model automation with multimodal LLMs and retrieval-augmented generation</a></td>
+<td>A multimodal model cleans sketches and identifies functions and dimensions; vision extracts wall/window coordinates. RAG retrieves thermal properties and schedules from EnergyPlus cases in the same climate zone.</td>
+<td>Cross reference/predicted geometry with reference/retrieved parameters to decompose load errors. Hold out source projects and climates, then compare opening edits under common weather and schedules.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="representationsobservations-and-usable-outputs">Representations,observations and usable outputs</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Mechanism</th>
+<th>Suggested comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.isprsjprs.2026.09.022">PC2Mesh: Reconstruction of building polygonal meshes from airborne LiDAR point clouds</a></td>
+<td>Arbitrary-sided polygons are encoded as unified token sequences, with a Transformer learning geometry and topology jointly through autoregression to produce compact building meshes.</td>
+<td>Match point density, mesh-token budget and postprocessing across joint-token and vertex/face-stage generation; report distances, edge recall, solid validity and complexity-stratified outcomes.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.isprsjprs.2025.12.012">Synthetic learning for primitive-based building model reconstruction from point clouds</a></td>
+<td>Ten roof-primitive classes generate 100000 synthetic buildings with interior, edge and corner sampling.Two lightweight Transformers classify primitives and estimate parameters before transfer to measured point clouds.</td>
+<td>Compare uniform, edge/corner-enriched and noisy sampling at equal budgets; hold out roof combinations, densities and sensor platforms, and score classes, parameters and assembled validity separately.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-293-2026">GT-LOD3: LOD3 Semantic 3D Building Reconstruction Benchmark Dataset</a></td>
+<td>Thirty-two LoD3 building instances pair UAS clouds, images, point labels and manually reconstructed models, with evaluation of opening detection, projected geometry and semantic completeness.</td>
+<td>Hold out buildings and locations with fixed registration and projection rules; report opening-instance F1, surface error, semantic completeness and watertight/topological validity together.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XI-2-2026-303-2026">SF-Recon: Simplification-Free Lightweight Building Reconstruction via 3D Gaussian Splatting</a></td>
+<td>Normal-gradient guidance optimizes structural Gaussians, multi-view edge consistency prunes primitives, and depth-constrained tracks feed Delaunay meshing for lightweight surfaces.</td>
+<td>Fix images, cameras and face budgets while ablating edge guidance, pruning and depth constraints; plot geometry error, face count and total runtime and check closedness.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-203-2026">SVI2LoD3: Agent-Driven Reconstruction of LoD3 Façade Openings in Semantic 3D City Models from Volunteered Street View Imagery using Large Language and Visual Models</a></td>
+<td>Zero-shot segmentation, LLM refinement and expert programs generate openings with CityGML part hierarchies.FFD averages global and patch visual-feature cosine distances.</td>
+<td>Use matched masks to ablate segmentation, language refinement and rule projection with building/source holdouts; report instance precision/recall, FFD,3D placement error and CityGML checks.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-X-4-W8-2025-861-2026">Graph-Based Deep Learning for Mesh-Based 3D Building Reconstruction</a></td>
+<td>Normals and connectivity isolate roofs.First- and second-ring face neighborhoods feed a multi-input U-shaped network for local-feature learning and corner detection toward simplified building representations.</td>
+<td>Fix mesh and features to compare one-ring, two-ring and multiscale neighborhoods; vary triangle density and noise and score corner recall, ridge connectivity and surface distance.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-285-2026">Robust and Detailed 3D Building Model Generation from Airborne Laser Scanning Point Clouds via Piecewise Affine-Linear Mumford-Shah Segmentation</a></td>
+<td>Piecewise-affine Mumford–Shah segmentation, graph-cut polygon regularization and global plane estimation convert public LiDAR and cadastral footprints into detailed roofs, providing a geometric baseline.</td>
+<td>Match cadastral footprints and clouds across learned meshes, primitive fitting and this geometric baseline; stratify roof complexity, footprint error, seams and watertightness.</td>
+</tr>
+<tr>
+<td><a href="https://link.springer.com/article/10.1007/s12518-026-00748-5">A unified framework for 3D building surface reconstruction from fused LiDAR and photogrammetric data</a></td>
+<td>ICP alignment, hole extraction and Laplacian supplementation are followed by cloud-distance/completeness assessment before Marching Cubes meshing, providing an observation baseline for learned reconstruction.</td>
+<td>Fix cameras and reference coordinates across single-source, direct-fusion and hole-enhanced data, then apply one mesher; measure coverage, registration, substitute-point bias and final surface error separately.</td>
+</tr>
+<tr>
+<td><a href="https://elib.dlr.de/227279/">GeoPriorPC: Nadir-view to 3D Point Cloud Reconstruction for buildings via Two-Stage Diffusion Priors</a></td>
+<td>A first stage predicts latent oblique surface normals from nadir imagery.A DiPT stage injects the prior through adaLN-Zero and local cross-attention to connect global shape with spatial detail.</td>
+<td>Fix point count and training budget across pixel normals, latent normals and conditioning branches; evaluate CD, EMD and fixed-threshold F1 by roof class, viewpoint and held-out location.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.40922">Adversarial Procedural Modeling: Learning Programs for Building Interiors</a></td>
+<td>A generator agent writes probabilistic programs and a discriminator writes batch constraint checks.Provenance traces failures to source lines; the resulting program samples briefs, room graphs, layouts, furniture and assets in stages.</td>
+<td>Fix briefs, seeds and asset libraries across per-scene agents and reusable programs; report valid-input coverage, door connectivity, furniture passage, edit preservation and amortized development cost.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2607.03872">SharpSplat: Edge-Regularized 3D Gaussian Splatting for High Fidelity Urban Building Reconstruction from UAV images</a></td>
+<td>SAM3 building masks and Sobel edges supervise rendered RGB gradients at architectural boundaries, studying image-edge quality within the existing 3DGS architecture.</td>
+<td>Fix cameras, masks and iterations while varying edge-loss weight and segmentation error; add depth, plane and mesh measurements to study propagation from image quality to geometry.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2611.19773">SemLite-GS: Semantic-Selective Parallel Gaussian Splatting for Lightweight Building Reconstruction from UAV Oblique Imagery</a></td>
+<td>An orthographic reference propagates building identities to oblique views.Parallel PGSR updates target Gaussians while fixed context preserves visibility; architectural planes guide SDF optimization and adaptive polygon allocation.</td>
+<td>Match resolution, cameras and target count across full-scene, sequential-instance and selective-parallel training; plot total time, memory, boundary and surface error against instance count, including shared initialization.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="structural-recovery-alignment-and-model-use">Structural recovery, alignment and model use</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Mechanism</th>
+<th>Comparison design</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jag.2026.105645">3D building wireframe reconstruction via edge point regression</a></td>
+<td>Self-supervised pretraining precedes edge-point and parameter regression. Point-to-line and projection constraints, edge matching and NMS produce structured roof wireframes.</td>
+<td>Fix point counts and annotation budgets; ablate pretraining, projection loss and NMS. Stratify density, missing corners and roof complexity, reporting geometry, connectivity and memory.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.jfranklin.2026.109128">OccuPoint2Roof: A progressive joint completion and reconstruction framework for 3D building roofs from occluded LiDAR point clouds</a></td>
+<td>Channel attention detects visible corners, a Transformer infers missing corners from global context, and point support near edge midpoints guides connections across the combined vertex set.</td>
+<td>Apply matched occlusions to complete roofs and score visible/missing corners separately. Vary occlusion shape, density and generation budget, tracking closure and erroneous cross-hole connections.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.displa.2026.103478">LCSR: Low-cost surface reconstruction for outdoor monolithic buildings based on Gaussian splatting</a></td>
+<td>Dense Gaussians preserve detail; dual filtering uses the initial cloud to remove surrounding floaters; planar constraints align primitives with building surfaces before meshing.</td>
+<td>Fix views, iterations and meshing resolution; add densification, filtering and planar constraints separately. Record peak memory, time, geometry F1 and detail retention as Pareto curves.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.autcon.2026.107138">2 views to 3D: Spatially aligned structure reconstruction using large generative models</a></td>
+<td>An image-to-triplane Transformer connects to hybrid triplane–NeRF rendering, using epipolar-guided sampling and attention aggregation for cross-view correspondence.</td>
+<td>Fix two images and cameras while sweeping baseline and shared visibility. Measure novel-view quality, surface error, scale and completeness to locate alignment gains in geometry and appearance.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1016/j.isprsjprs.2026.02.033">Efficient multi-objective dynamic programming for building mesh optimization with 3D lines</a></td>
+<td>Line-guided local submeshes undergo dynamic-programming retriangulation over perimeter and dihedral-angle objectives. Adaptive weights and probabilistic decisions reduce the search.</td>
+<td>Fix meshes and line constraints; cross adaptive weights with probabilistic pruning. Compare accuracy, edge retention, topology validity and time while varying line uncertainty.</td>
+</tr>
+<tr>
+<td><a href="https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/">CityZen: LOD2 building reconstruction with a point cloud-free model-driven approach</a></td>
+<td>Monocular height estimation, roof classification and model-driven construction form a pipeline. DSMNet, HTC-DC-Net and TSE-Net are compared; footprints bound geometry while height and semantics drive 3D instances.</td>
+<td>Cross reference/predicted heights and roof classes to decompose 3D errors. Hold out districts and types, recording height error, roof matching, volume and valid solids.</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XII-4-W1-2026/293/2026/">Assessing and fixing LOD2 building models for Urban Energy Digital Twin</a></td>
+<td>Mesh connectivity becomes a graph whose boundary, adjacency and local geometry locate defects. Geometry-constrained repairs restore watertightness and 2-manifold consistency.</td>
+<td>Retain original/repaired models and use shared tolerances for defects, volume, area and import success. Compare simulation changes and repair costs under common weather and thermal parameters.</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/127/2026/">Multi-Source Fusion of Roof Skeletons, LiDAR and Street-View Imagery for Semi-Automated LoD-2 Building Modelling</a></td>
+<td>Georeferenced HEAT roof skeletons undergo two-stage LiDAR fusion and ground initialization. Panorama selection, segmentation and homography supply façade textures.</td>
+<td>Match roof skeletons and LiDAR; compare simple height assignment, two-stage fusion and ground initialization through roof error, complete models, texture coverage and manual edits.</td>
+</tr>
+<tr>
+<td><a href="https://www.mdpi.com/2073-431X/15/8/488">RoBus: A Multimodal Dataset for Controllable Road Networks and Building Layout Generation</a></td>
+<td>Six-channel images, road graphs, height-bearing buildings and template text support conditional layouts. Overlapping tiles are grouped spatially before splitting.</td>
+<td>Fix spatial splits and training budgets; compare image, graph and text conditioning through road connectivity, building validity, density/height distributions, control satisfaction and diversity.</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/187/2026/">LoD2-Former: Multi-Modal Transformer-Based 3D Building Wireframe Reconstruction</a></td>
+<td>A dual-stream Transformer fuses LiDAR height maps and aerial features before 2D corner detection,3D lifting and edge prediction. Shared building identifiers align images, clouds and roof labels.</td>
+<td>Fix training buildings and labels; compare height maps, imagery and fusion. Vary registration shifts and LiDAR sparsity, reporting corners, edges, closure and cross-dataset results.</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/">RoofVIP Benchmark Dataset: 2D Roof Planar Polygons and Very High-Resolution Digital Orthophotos Pairs for Building Roof Reconstruction</a></td>
+<td>High-resolution RGB orthophotos are paired with 2D roof vectors and predefined train/validation/test splits for geometry-aware roof parsing.</td>
+<td>Fix splits and resolution; compare segmentation and vector generation through region IoU, boundaries/corners and polygon validity by complexity, then use common height lifting to evaluate 3D error propagation.</td>
+</tr>
+<tr>
+<td><a href="https://isprs-annals.copernicus.org/articles/XI-2-2026/439/2026/">From Pixels to Polylines: Extracting City-scale Vectorized Roof Structures with Line Segment Detection Networks</a></td>
+<td>ULSD, HAWP, F-Clip and L-CNN roof-line workflows align image tiles with GeoJSON labels and convert predicted segments into geospatial vectors.</td>
+<td>Match splits, pixel scale and post-processing; retain segment/junction metrics and vector validity, separating prediction gains from stitching/cleaning gains and cost.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="geometry-priors-observations-and-executable-structures">Geometry priors, observations and executable structures</h2>
+<table>
+<thead>
+<tr>
+<th>Study</th>
+<th>Mechanism</th>
+<th>Controlled comparison</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://link.springer.com/chapter/10.1007/978-3-032-37432-5_33">Delaunay Canopy: Building Wireframe Reconstruction from Airborne LiDAR Point Clouds via Delaunay Graph</a></td>
+<td>Face normals yield edge dihedral angles; incident-edge aggregation scores corner candidates. Curvature narrows the corner search and shortest-path scores modulate wire queries.</td>
+<td>Fix point clouds and model budgets while crossing uniform sampling, corner scores, path priors and graph connectivity. Hold out noise, density, internal corners and roof complexity; score vertices, edges and topology separately.</td>
+</tr>
+<tr>
+<td><a href="https://www.mdpi.com/2220-9964/15/2/92">Airborne LiDAR Point Cloud Building Reconstruction Based on Planar Optimal Combination and Feature Line Constraints</a></td>
+<td>Adaptive hypervoxels and global graph cuts extract roof planes. Projected contours and height changes infer vertical structures; ridge/valley constraints guide hypothesis selection over candidate planes.</td>
+<td>Match candidate-plane counts and solver budgets while crossing vertical-wall inference and line constraints. Report point/surface fit, independent geometry, closure, face count and small-feature retention.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.14358/PERS.25-00218R3">Three-dimensional Building Reconstruction from Airborne Lidar and Optical Imagery with Optimized Energy Weighting</a></td>
+<td>Region growing and iterative voting refine plane segmentation. Manually annotated image corners are back-projected to infer facades; binary linear programming selects polyhedra and Bayesian optimization tunes energy weights.</td>
+<td>Fix point density, images and annotated-corner counts across fixed and Bayesian-tuned weights. Hold out shape/occlusion conditions and report geometry, closure, complexity and annotation time.</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S2666165926001778">Region-aware neural radiance fields for three-dimensional building reconstruction and facade detail preservation</a></td>
+<td>A3D spatial attention field increases sampling in complex-texture regions. Learned SDFs produce meshes separately from texture synthesis; region-guided refinement retains critical facade geometry.</td>
+<td>Fix views, total samples and training budgets while crossing regional sampling, SDF decoupling and local refinement. Report global surfaces, critical-region detail and texture metrics together.</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S2352710226017985">An integrated damage-fidelity and geometry-enhancing Gaussian Splatting framework for post-earthquake building reconstruction</a></td>
+<td>SfM initializes coarse geometry. Curvature/boundary rates guide densification; hierarchical color clustering and gated residual/view attention fuse defect evidence under photometric, perceptual and geometric losses.</td>
+<td>Fix Gaussian count, images and optimization steps across densification, color-initialization and view-fusion ablations. Stratify by crack width, occlusion and view count.</td>
+</tr>
+<tr>
+<td><a href="https://doi.org/10.1080/13658816.2026.2682959">Pano2Cloud: enhancing street-view based point cloud by a dual-layer deep matching for 3D building façade reconstruction</a></td>
+<td>Semantic/spatial clustering matches attention boxes across adjacent street views; attention-constrained deep matching links feature points. Contour-driven enrichment improves facade completeness.</td>
+<td>Fix panorama counts and pose conditions across box matching, point matching and contour enrichment. Hold out baselines, repeated textures and occlusion; report metric geometry and both completeness definitions.</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/pii/S0926580526000166">Efficient UAV trajectory optimization for fine-detailed 3D building reconstruction</a></td>
+<td>A reconstructability-aware front end plans observations, an intermediate stage creates spatial constraints, and optimal control produces continuous trajectories satisfying dynamics and safety.</td>
+<td>Fix the reconstructor and flight region under matched image budgets across geometric paths and executable trajectories. Report coverage, reconstruction errors, distance, time and turning cost.</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2612.07444">Building New York City with Agents</a></td>
+<td>Maps, street/aerial views and web facts ground a coarse specification. Agents program facade systems, elements and shapes through a hierarchical SDK and geometry/visual checks. Recurring structures from strong runs become skills reused by lower-cost agents.</td>
+<td>Fix building evidence and agent budgets across base SDKs, strong-model demonstrations and skill libraries. Hold out buildings and component families; score geometric consistency, joint validity, skill reuse and generation cost.</td>
+</tr>
+</tbody>
+</table></main></body></html>
