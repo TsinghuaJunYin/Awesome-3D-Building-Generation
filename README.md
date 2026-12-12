@@ -1,11 +1,15 @@
 # Awesome AI for 3D Building Generation
 
-**Papers · Code · Datasets · Metrics · Research Insights**
-
-Editable building form, structured geometry, multi-storey spaces, procedural programs, urban assets, and geometry-to-simulation interfaces.
 
 [Research synthesis](docs/research-brief.md) · [Study comparisons](docs/evidence.md) · [Data and metrics](docs/benchmarks.md) · [Paper notes](docs/papers.md) · [Code and data](docs/software.md) · [JSON](data/papers.json) · [CSV](data/papers.csv)
 
+## Data and metrics
+
+[Data and metrics](docs/benchmarks.md) · [JSON](data/study-protocols.json) · [CSV](data/study-protocols.csv)
+
+## Code and data
+
+[Code and data](docs/software.md) · [Publication index](docs/by-source.md)
 ## Contents
 
 - [News](#news)
@@ -1062,10 +1066,4 @@ Editable building form, structured geometry, multi-storey spaces, procedural pro
 
 ### Historical interactive modeling
 
-## Data and metrics
 
-[Data and metrics](docs/benchmarks.md) · [JSON](data/study-protocols.json) · [CSV](data/study-protocols.csv)
-
-## Code and data
-
-[Code and data](docs/software.md) · [Publication index](docs/by-source.md)
