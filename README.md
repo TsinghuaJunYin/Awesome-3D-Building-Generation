@@ -1,15 +1,19 @@
 # Awesome AI for 3D Building Generation
 
+**Papers · Code · Datasets · Metrics · Research Insights**
+
+Editable building form, structured geometry, multi-storey spaces, procedural programs, urban assets, and geometry-to-simulation interfaces.
 
 [Research synthesis](docs/research-brief.md) · [Study comparisons](docs/evidence.md) · [Data and metrics](docs/benchmarks.md) · [Paper notes](docs/papers.md) · [Code and data](docs/software.md) · [JSON](data/papers.json) · [CSV](data/papers.csv)
 
-## Data and metrics
+[![Conditional generation of roads and building layouts](assets/figures/robus-multimodal-height-layouts-2026-fig-07.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-07.png)
 
-[Data and metrics](docs/benchmarks.md) · [JSON](data/study-protocols.json) · [CSV](data/study-protocols.csv)
+**Conditional generation of roads and building layouts.** Road generation uses attribute conditions, while building graphs combine block boundaries, graph encodings and building attributes.
 
-## Code and data
+Figure 7 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
-[Code and data](docs/software.md) · [Publication index](docs/by-source.md)
+**Research resources:** [Data and metrics](docs/benchmarks.md) · [Author code and implementations](docs/software.md) · [Source index](docs/by-source.md)
+
 ## Contents
 
 - [News](#news)
@@ -26,7 +30,27 @@
   - [Reconstruction to physical simulation](#reconstruction-to-physical-simulation)
   - [Historical interactive modeling](#historical-interactive-modeling)
 
+## Data and metrics
+
+[Data and metrics](docs/benchmarks.md) · [JSON](data/study-protocols.json) · [CSV](data/study-protocols.csv)
+
+[![Aligned representations through the preparation pipeline](assets/figures/robus-multimodal-height-layouts-2026-fig-02.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-02.png)
+
+**Aligned representations through the preparation pipeline.** Aligned and cropped road, greenery, water and building information becomes image, graph and text representations.
+
+Figure 2 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
+
+## Code and data
+
+[Code and data](docs/software.md) · [Publication index](docs/by-source.md)
+
+
 ## News
+
+
+- **2026-12-13:** Added 4 attributed paper figures connecting methods, results and evaluation.
 
 - **2026-12-11 · Geometry and editing comparisons:** Integrated 28 study evaluations spanning cuboid/IFC editing, procedural CAD, roof wireframes, solid validity, multimodal alignment and memory/view budgets. Existing numerical results connect to matched comparison designs.
 
@@ -54,6 +78,13 @@
 ### 2. Geometry and topology: representations define the structures available for generation and revision
 
 - **The candidate space shapes failure modes.** [PolyFit](https://doi.org/10.1109/iccv.2017.258) selects candidate planes, PolyGNN selects candidate solids, and [PC2Mesh](https://doi.org/10.1016/j.isprsjprs.2026.09.022) jointly generates geometry/topology tokens. Report proposal recall, selection errors and final closure separately. Priors such as [Delaunay Canopy](https://doi.org/10.1007/978-3-032-37432-5_33) can also enter proposal generation and structural selection at different stages.
+
+[![Axis-distributed coordinate tokens](assets/figures/bdc-perceptual-loop-lod2-2026-fig-04.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-04.png)
+
+**Axis-distributed coordinate tokens.** The x, y and z coordinates enter separate discrete spaces before autoregressive mesh construction. Compare quantization precision, sequence length and resulting mesh structure together.
+
+Figure 4 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **Separate feedback granularity from supervision sources.** [BuildingGPT](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_BuildingGPT_Auto-Regressive_Building_Wireframe_Reconstruction_Model_with_Reinforcement_Learning_CVPR_2026_paper.html) uses sequence preferences, GREO uses edge feedback, and BWFNet adds footprint-based weak labels. Under matched annotation and candidate budgets, missing edges, false edges and topological validity locate the gains more directly.
 - **Connections must support building use.** [Building-GAN](https://openaccess.thecvf.com/content/ICCV2021/papers/Chang_Building-GAN_Graph-Conditioned_Architectural_Volumetric_Design_Generation_ICCV_2021_paper.pdf), Building-Diffusion and MANSION connect functional graphs, voxels and scenes. Multi-storey tests should retain floor correspondence, stairs, door/wall and isolated-space checks. Parametric roofs and mesh-to-CAD workflows also require executable operations and valid solids after editing.
 
@@ -61,6 +92,13 @@
 
 - **Object extent supplies prior information.** The [open-boundary completion study](https://doi.org/10.1016/j.autcon.2026.107052) distinguishes complete-object, partial-observation and detected boxes.[OccuPoint2Roof](https://doi.org/10.1016/j.jfranklin.2026.109128) detects visible corners, completes missing ones and determines connections; synthetic-occlusion vertex/edge F1 scores are 0.933/0.913. Evaluate missing regions, previously visible regions, closure and erroneous connections across holes separately.
 - **Multimodal gains depend on registration and scale.** [LoD2-Former](https://doi.org/10.5194/isprs-annals-XI-2-2026-187-2026) fuses aerial images and height maps;[dual-view reconstruction](https://doi.org/10.1016/j.autcon.2026.107138) uses epipolar sampling.[Multi-source LoD2 fusion](https://doi.org/10.5194/isprs-annals-XI-2-2026-127-2026) reports 0.445-metre roof-surface RMSE over 1000 buildings, with a separate street-view texture branch. Measure geometry, registration and texture coverage individually.
+
+[![Height-map comparison on a shared sample](assets/figures/cityzen-monocular-roof-models-2026-fig-03.png)](assets/figures/cityzen-monocular-roof-models-2026-fig-03.png)
+
+**Height-map comparison on a shared sample.** The same Bologna sample shows reference nDSM alongside DSMNet, HTC-DC-Net and TSE-Net predictions. Use building edges, local detail, pixel errors and per-building errors to trace height priors into downstream geometry.
+
+Figure 3 · Mehmet Büyükdemircioğlu et al. · [Paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **Additional observations have acquisition costs.** Extra captures,[UAV trajectory planning](https://doi.org/10.1016/j.autcon.2026.106775) and [manual image corners](https://doi.org/10.14358/PERS.25-00218R3) all change available information. Record actual viewpoints, visible coverage, manual correction time and acquisition costs when comparing them with stronger priors or synthetic training data.
 
 ### 4. Façades and detail: measure openings, surfaces and asset information separately
@@ -69,17 +107,51 @@
 - **Trace image-edge gains into the mesh.** [SharpSplat](https://arxiv.org/abs/2607.03872) supervises RGB edges;[SF-Recon](https://doi.org/10.5194/isprs-annals-XI-2-2026-303-2026) combines normal gradients, cross-view filtering and depth constraints. Retain edge maps, Gaussians, depth and meshes, and evaluate image quality, plane errors, seams and solid validity separately.
 - **Allocate detail for the intended task.** [REUrbanGS](https://openaccess.thecvf.com/content/ICCV2025/html/Yuan_Robust_and_Efficient_3D_Gaussian_Splatting_for_Urban_Scene_Reconstruction_ICCV_2025_paper.html) controls LoD density;[DGE-GS](https://doi.org/10.1016/j.jobe.2026.116976) densifies along defect boundaries. Pair Gaussian/face counts and local-revision costs with inspection, measurement or simulation accuracy. Texture, exposure and HBIM object identity each require their own checks.
 
+
+[![Building detail as an explicit target](assets/figures/bdc-perceptual-loop-lod2-2026-fig-01.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-01.png)
+
+**Building detail as an explicit target.** The side-by-side LoD2.0 and LoD2.1/2.2 examples make roof composition, subsidiary components and geometric detail separate evaluation targets.
+
+Figure 1 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ### 5. City generation: evaluate control, continued expansion and geographic transfer
 
 - **Separate geographic alignment from appearance.** [Sat2City v2](https://arxiv.org/abs/2606.24138) extends v1 synthetic height maps/random appearance to real imagery and weakly aligned textured meshes, anchoring materials to generated geometry. Retain geometry, texture, geographic alignment and held-out-city results separately.
+
+[![Locating low-scoring instances across a city area](assets/figures/bdc-perceptual-loop-lod2-2026-fig-07.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-07.png)
+
+**Locating low-scoring instances across a city area.** Generated buildings in the Kyoto area are highlighted by BMQI quality. Retain instance scores and spatial locations to aggregate errors by roof type and neighbourhood conditions.
+
+Figure 7 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **Expansion can alter existing regions.** [SynCity](https://openaccess.thecvf.com/content/ICCV2025/html/Engstler_SynCity_Training-Free_Generation_of_3D_Worlds_ICCV_2025_paper.html) fuses successive blocks; Yo’City uses hierarchical planning and scene graphs. Track drift in existing regions, seams, repeated instances and constraint satisfaction after each expansion to assess continued generation beyond its final rendering.
 - **Control conditions and transfer difficulty jointly define the task.** [RoBus](https://doi.org/10.3390/computers15080488) aligns roads, heights, imagery and text, and groups overlapping tiles by spatial connectivity;[ArchWorld](https://neurips.cc/virtual/2026/poster/149360) examines geographic errors. Stratify by city, building type, occlusion and height provenance, and report condition satisfaction, diversity and cross-city errors separately.
+
+[![Matching building contours to 3D assets](assets/figures/robus-multimodal-height-layouts-2026-fig-09.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-09.png)
+
+**Matching building contours to 3D assets.** Contour matching and 3D feature similarity retrieve candidate building assets for perceptible urban scenes.
+
+Figure 9 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### 6. Evaluation: report surfaces, relations and coverage over all inputs
 
 - **Surface proximity and engineering validity can rank systems differently.** In [S2Bench](https://arxiv.org/abs/2611.28197), Sol achieves 95.6% coverage at 5 centimetres, 63.2% mIoU and 27.3% full-scene engineering pass rate; Opus reaches 37.5% engineering pass rate. Evaluate door/window hosts, wall seams, support paths and component identity alongside surface error.
+
+[![Decomposing mesh quality into structural factors](assets/figures/bdc-perceptual-loop-lod2-2026-fig-03.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-03.png)
+
+**Decomposing mesh quality into structural factors.** BMQI combines roof adjacency and abundance, façade verticality and overall enclosure. Pair geometric distance with these structural components to locate instances with similar surfaces and different connectivity quality.
+
+Figure 3 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **Every validity rate needs a denominator.** In [APM’s RPLAN experiment](https://arxiv.org/abs/2611.40922), 1000 inputs yield 859 returned layouts and 732 valid ones: 85.2% validity among returns and 73.2% coverage over all inputs. List inputs, returns, completions, valid outputs and failure types together; the complete-home comparison uses a separate shared-brief setting.
 - **Scale and search budget are result conditions.** [AstraLOD3](https://arxiv.org/abs/2609.28061) computes point-cloud metrics at each building’s SfM scale;[mesh-to-CAD](https://doi.org/10.1016/j.jag.2026.105583) compares 10, 20 and 100 candidate sequences. Align metric scale, cameras and sampling, and report candidates, revisions and total time. Provenance recognition, shape similarity and functional assessment also need distinct labels.
+
+
+[![Vector evaluation across positions, boundaries and instances](assets/figures/roofvip-vector-image-benchmark-2026-fig-09.png)](assets/figures/roofvip-vector-image-benchmark-2026-fig-09.png)
+
+**Vector evaluation across positions, boundaries and instances.** The four complete panels explain positional accuracy, line distance, reconstruction score and count completeness. Position errors, building and roof F1, and instance counts each retain an explicit evaluation target.
+
+Figure 9 · Chaikal Amrullah et al. · [Paper](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ### 7. Physical interfaces: trace geometry conversion into energy, wind and daylight errors
 
@@ -87,10 +159,24 @@
 - **Evaluate repairs through a common physical task.** [LoD2 graph repair](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-293-2026) addresses watertightness and manifold consistency; the [satellite-to-wind workflow](https://doi.org/10.1016/j.buildenv.2026.114811) sends regularized footprints to CFD. Retain original, repaired and reference models, and compare solver success, physical error and repair extent under shared weather, materials, equipment and schedules.
 - **Selection, training feedback and guidance act at different stages.** [Thermal-comfort diffusion](https://doi.org/10.1016/j.buildenv.2026.115368) feeds better simulated samples back into training;[Text2BIM](https://doi.org/10.1061/JCCEE5.CPENG-6386) applies domain rules;[Sketch-to-Energy](https://doi.org/10.1016/j.enbuild.2026.117387) connects geometry to hourly loads. Match generation/solver budgets when comparing best-of-N, data feedback and conditional guidance, and independently verify selected designs.
 
+
+[![Comparing recurrent quality filtering under a shared budget](assets/figures/bdc-perceptual-loop-lod2-2026-fig-05.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-05.png)
+
+**Comparing recurrent quality filtering under a shared budget.** Four independent sequences show shape changes during BMQI-threshold recurrent generation. When connecting this process to physical evaluation, account separately for score-based acceptance, geometric repair and simulation costs.
+
+Figure 5 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 ### 8. Cost and design coverage: include preparation, repeated outputs and failures
 
 - **Candidate counts in descriptor space can overstate design choice.** The [block-descriptor projection study](https://doi.org/10.1016/j.apenergy.2026.128733) maps 2000 NSGA-II descriptor candidates to 51 unique feasible blocks. Report unique geometry, feasible coverage and independent physical ranking before choosing between more sampling and a better inverse mapping.
 - **Reuse gains depend on production scale.** [APM](https://arxiv.org/abs/2611.40922) reuses agent-developed programs;[SemLite-GS](https://arxiv.org/abs/2611.19773) shares initialization and selectively updates instances. Cumulative costs should include development, SfM, segmentation, initialization, execution and manual revision. Compare average costs at different production scales under matched valid coverage and quality.
+
+
+[![Carrying input provenance into city-model comparisons](assets/figures/cityzen-monocular-roof-models-2026-fig-05.png)](assets/figures/cityzen-monocular-roof-models-2026-fig-05.png)
+
+**Carrying input provenance into city-model comparisons.** For the same Bologna tile and viewpoint, the upper model uses CityZen-predicted heights and the lower model uses LiDAR heights with Roofer. Record acquisition, training, inference and revision costs, and align building matching and height datums.
+
+Figure 5 · Mehmet Büyükdemircioğlu et al. · [Paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 ## Papers
 
@@ -241,6 +327,13 @@
   Monocular height estimation, roof classification and model-driven construction form a pipeline. DSMNet, HTC-DC-Net and TSE-Net are compared; footprints bound geometry while height and semantics drive 3D instances.
 
   Inputs comprise RGB orthophotos and building footprints, with inferred heights, roof classes and final models forming successive evaluation stages. Cross reference/predicted heights and roof classes to decompose 3D errors. Hold out districts and types, recording height error, roof matching, volume and valid solids.
+
+
+[![From orthophotos to LoD2 buildings](assets/figures/cityzen-monocular-roof-models-2026-fig-01.png)](assets/figures/cityzen-monocular-roof-models-2026-fig-01.png)
+
+**From orthophotos to LoD2 buildings.** CityZen connects building footprints, monocular height prediction, roof classification and parametric reconstruction, then exports CityJSON and visualization models. Inspect predicted heights, footprint-level statistics and terrain alignment separately.
+
+Figure 1 · Mehmet Büyükdemircioğlu et al. · [Paper](https://isprs-archives.copernicus.org/articles/XLIX-B2-2026/351/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 - **[2026-07-15] [An integrated damage-fidelity and geometry-enhancing Gaussian Splatting framework for post-earthquake building reconstruction](https://www.sciencedirect.com/science/article/pii/S2352710226017985)** · *Journal of Building Engineering*
 
@@ -764,6 +857,13 @@
 
   The paper reports 72400 paired samples:256×256 tiles,5 m pixels and 20% overlap, with an 8:1:1 group split. Observed and neighborhood-imputed heights have distinct origins. Fix spatial splits and training budgets; compare image, graph and text conditioning through road connectivity, building validity, density/height distributions, control satisfaction and diversity.
 
+[![From multimodal urban tiles to 3D applications](assets/figures/robus-multimodal-height-layouts-2026-fig-01.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-01.png)
+
+**From multimodal urban tiles to 3D applications.** Raster tiles, road graphs, building vectors and text describe urban conditions, including building height and density for downstream 3D scenes.
+
+Figure 1 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
+
 - **[2026-06-27] [A surrogate-assisted framework for district-scale urban morphology optimization toward reduced building energy demand](https://doi.org/10.1016/j.apenergy.2026.128294)** · *Applied Energy*
 
   [Paper](https://doi.org/10.1016/j.apenergy.2026.128294) · [Code](https://github.com/haolinwang1313/Co-Opt-of-UM-and-ED-via-GA) · [Dataset](https://github.com/haolinwang1313/Co-Opt-of-UM-and-ED-via-GA/tree/main/data)
@@ -912,6 +1012,13 @@
 
   LoD2.0 experiments report a 13% average improvement in geometric proximity and BMQI near 0.99 on PLATEAU. Results use the authors’ perceptual protocol; solid validity, openings and physical interfaces form additional evaluation layers. Match candidate counts and rounds across one-shot generation, BMQI selection and feedback. Retain similarity, unique geometry counts and independent solid checks by building type.
 
+
+[![Perceptual scoring in the generation loop](assets/figures/bdc-perceptual-loop-lod2-2026-fig-02.png)](assets/figures/bdc-perceptual-loop-lod2-2026-fig-02.png)
+
+**Perceptual scoring in the generation loop.** Image conditioning, the building generator and a quality threshold form a feedback loop. Retain candidate meshes and BMQI at each round, and compare against one-pass generation with the same candidate budget.
+
+Figure 2 · Lingfeng Liao et al. · [Paper](https://doi.org/10.5194/isprs-annals-XII-4-W1-2026-227-2026) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+
 - **[2026-09-28] [Towards AI-Generated 3D City Models: Bridging Research and Practice](https://doi.org/10.5194/isprs-archives-L-4-W2-2026-87-2026)** · *ISPRS Archives 2026*
 
   [Paper](https://doi.org/10.5194/isprs-archives-L-4-W2-2026-87-2026) · [PDF](https://isprs-archives.copernicus.org/articles/L-4-W2-2026/87/2026/isprs-archives-L-4-W2-2026-87-2026.pdf)
@@ -933,6 +1040,13 @@
   [Paper](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/) · [PDF](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/isprs-annals-XI-2-2026-207-2026.pdf)
 
   High-resolution RGB orthophotos are paired with 2D roof vectors and predefined train/validation/test splits for geometry-aware roof parsing.
+
+
+[![Checking splits across roof complexity](assets/figures/roofvip-vector-image-benchmark-2026-fig-08.png)](assets/figures/roofvip-vector-image-benchmark-2026-fig-08.png)
+
+**Checking splits across roof complexity.** RoofVIP plots training, validation and test samples in geometric-complexity bins. Aggregate boundary, corner and roof-instance results by complexity within the fixed split.
+
+Figure 8 · Chaikal Amrullah et al. · [Paper](https://isprs-annals.copernicus.org/articles/XI-2-2026/207/2026/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
 - **[2026-04-24] [ArchSym: Detecting 3D-Grounded Architectural Symmetries in the Wild](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_ArchSym_Detecting_3D-Grounded_Architectural_Symmetries_in_the_Wild_CVPR_2026_paper.html)** · *CVPR 2026*
 
@@ -1065,5 +1179,4 @@
   Image observations and geographic information yield building/opening vectors and SketchUp API models.
 
 ### Historical interactive modeling
-
 
