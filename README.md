@@ -8,7 +8,7 @@ Editable building form, structured geometry, multi-storey spaces, procedural pro
 
 [![Conditional generation of roads and building layouts](assets/figures/robus-multimodal-height-layouts-2026-fig-07.png)](assets/figures/robus-multimodal-height-layouts-2026-fig-07.png)
 
-**Conditional generation of roads and building layouts.** Road generation uses attribute conditions, while building graphs combine block boundaries, graph encodings and building attributes.
+**Conditional generation of roads and building layouts.** Road generation uses attribute conditions, while building graphs combine block boundaries, graph encodings and building attributes. 
 
 Figure 7 · Tao Li et al. · [Paper](https://www.mdpi.com/2073-431X/15/8/488) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 
